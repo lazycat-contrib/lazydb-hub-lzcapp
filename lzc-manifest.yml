@@ -31,8 +31,8 @@ application:
 services:
 {{if .U.enable_mysql}}
   percona-server:
-    # upstream: percona/percona-server:8.4@sha256:5b487f9a819eca92b02bc7806b6b206cf1847931cb594f4326e4a57649617140
-    image: docker.1ms.run/percona/percona-server:8.4@sha256:5b487f9a819eca92b02bc7806b6b206cf1847931cb594f4326e4a57649617140
+    # upstream: percona/percona-server:8.4@sha256:98813b5f4d8ba49aade903449810fd2f298dad955de1537525132bf2582f406b
+    image: docker.1ms.run/percona/percona-server:8.4@sha256:98813b5f4d8ba49aade903449810fd2f298dad955de1537525132bf2582f406b
     environment:
       - MYSQL_ROOT_PASSWORD={{.U.mysql_root_password}}
       - MYSQL_DATABASE={{.U.mysql_database}}
